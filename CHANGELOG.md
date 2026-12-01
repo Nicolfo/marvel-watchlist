@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.1.7 - 2026-12-01
+
+Marvel Watchlist v0.1.7 adds VisionQuest as a released title, with its detailed summary in every language.
+
+### Highlights
+
+- VisionQuest now has its premiere date (13 October 2026), so it leaves the Upcoming list and takes its real place in release order.
+- Its detailed summary, ending and both mid-credits scenes included, is available behind the spoiler gate in all fourteen languages. It is written from published recaps and has not yet been checked against a viewing.
+- The three arrows into VisionQuest (from Avengers: Age of Ultron, WandaVision and Agatha All Along) are no longer marked as predicted.
+
+### Deployment
+
+Container image: `ghcr.io/nicolfo/marvel-watchlist:0.1.7`.
+
+The attached Helm chart is version `0.1.7` and defaults to the matching image tag. No values changes are needed. The versioned image is published by the tag-triggered CI workflow after its checks pass.
+
+[Full changelog](https://github.com/Nicolfo/marvel-watchlist/compare/v0.1.6...v0.1.7)
+
 ## v0.1.6 - 2026-10-28
 
 Marvel Watchlist v0.1.6 rewrites the home page title, description and heading around the words people search for.
