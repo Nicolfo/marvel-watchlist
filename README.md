@@ -66,11 +66,11 @@ Endgame*?" is a graph traversal rather than a guess.
   properly mirrored layout, plurals go through `Intl.PluralRules` (Russian's
   one/few/many, Arabic's dual), and the language is part of the URL so a shared
   link opens in the language it was shared in.
-- **Detailed summaries, behind a spoiler gate**: 97 of the 100 released titles
+- **Detailed summaries, behind a spoiler gate**: 98 of the 101 released titles
   have a full plot summary, ending included, so you can skip one and still
   follow what comes next. It is never shown unless you ask, and the text is not
   sent to the browser at all until you press the button; the short spoiler-free
-  synopsis stays exactly where it was. All 97 exist in all 14 languages, and
+  synopsis stays exactly where it was. All 98 exist in all 14 languages, and
   translation falls back to English per title, so a new release is readable
   everywhere the day it lands. An opt-in preference remembers if you would
   rather always see them.
@@ -111,7 +111,7 @@ blocked on somebody doing all of it.
 | | Where | Size | State |
 | --- | --- | --- | --- |
 | 1. Reviewing existing translations | `src/i18n/dictionaries/*.json` | ~185 strings each | All 14 written, none reviewed by a speaker |
-| 2. Translating plot summaries | `data/summaries/<locale>.json` | 97 titles, ~18,000 words | English complete; all 13 translations complete, unreviewed |
+| 2. Translating plot summaries | `data/summaries/<locale>.json` | 98 titles, ~18,000 words | English complete; all 13 translations complete, unreviewed |
 | 3. Adding a new language | both of the above | n/a | 14 supported |
 
 ### Fixing a word or a sentence
@@ -173,7 +173,7 @@ Both commands print it. As of the last update:
 ```
 UI strings   all 14 languages at 92-99% (the remainder are strings that are
              correctly identical to English)
-Summaries    all 14 languages at 97/100 released titles. The three missing
+Summaries    all 14 languages at 98/101 released titles. The three missing
              from English are declared pending, not forgotten
 ```
 
@@ -183,13 +183,13 @@ and none has been reviewed by a second speaker yet:
 
 | Language | Summaries | Language | Summaries |
 | --- | --- | --- | --- |
-| Español (es) | 97/97 | 简体中文 (zh-Hans) | 97/97 |
-| Português do Brasil (pt-BR) | 97/97 | 日本語 (ja) | 97/97 |
-| Français (fr) | 97/97 | 한국어 (ko) | 97/97 |
-| Deutsch (de) | 97/97 | العربية (ar) | 97/97 |
-| Italiano (it) | 97/97 | فارسی (fa) | 97/97 |
-| Türkçe (tr) | 97/97 | हिन्दी (hi) | 97/97 |
-| Русский (ru) | 97/97 | | |
+| Español (es) | 98/98 | 简体中文 (zh-Hans) | 98/98 |
+| Português do Brasil (pt-BR) | 98/98 | 日本語 (ja) | 98/98 |
+| Français (fr) | 98/98 | 한국어 (ko) | 98/98 |
+| Deutsch (de) | 98/98 | العربية (ar) | 98/98 |
+| Italiano (it) | 98/98 | فارسی (fa) | 98/98 |
+| Türkçe (tr) | 98/98 | हिन्दी (hi) | 98/98 |
+| Русский (ru) | 98/98 | | |
 
 The two titles missing from English, `wonder-man` and
 `spider-man-brand-new-day`, are deliberately unwritten rather than forgotten,

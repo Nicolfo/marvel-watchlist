@@ -303,7 +303,7 @@ describe("releaseOrder", () => {
     expect(ids[0]).toBe("x-men-the-animated-series");
     expect(ids.indexOf("x-men")).toBeLessThan(ids.indexOf("iron-man"));
     expect(ids.indexOf("logan")).toBeLessThan(ids.indexOf("the-defenders"));
-    expect(ids.at(-1)).toBe("vision-quest"); // undated sorts last
+    expect(ids.at(-1)).toBe("avengers-secret-wars");
   });
 
   it("drives Ready and Next up without dropping prerequisites", () => {

@@ -184,7 +184,7 @@ wait for someone who has actually watched them. They are listed in
 `PENDING`, so an *undeclared* gap still fails: a new release that nobody writes
 up will be caught.
 
-Every one of the site's thirteen other languages now covers the same 97 titles,
+Every one of the site's thirteen other languages now covers the same 98 titles,
 so the files differ from English only where English itself is deliberately
 silent. Each is a full rendering of the English prose rather than a machine
 pass. Names and terms follow that language's own dubs and comics, and clause
