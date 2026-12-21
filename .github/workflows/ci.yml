@@ -24,7 +24,9 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          # Shared with local dev. Keep it on the same version as the FROM
+          # lines in the Dockerfile, so CI tests what the image ships.
+          node-version-file: .nvmrc
           cache: npm
 
       - run: npm ci
