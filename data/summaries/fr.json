@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "fr",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-21",
   "note": "Résumés détaillés en français, spoilers compris, écrits pour qu'un lecteur qui saute un titre puisse quand même suivre ceux qui en dépendent. Traduction complète de l'original anglais : tout titre non traduit revient automatiquement à l'anglais, un par un. Pour ajouter ou corriger une entrée, utilisez la même clé que dans en.json et lancez `npm run summaries:validate`.",
   "items": {
     "iron-man": {
@@ -609,6 +609,14 @@
         "Le Client est Virgil Horton : petit-fils de Phineas, mari de Carrington et l'homme dont le visage a servi de modèle à l'apparence humaine d'Ultron. Il a aidé à reconstruire Vision et créé Jocasta afin de transférer son propre esprit dans le corps de Vision et de retrouver sa femme. Paladin change de camp et aide Tommy et sa complice Lisa à entrer. Virgil détruit Jocasta, les nanorobots de celle-ci redonnent un corps à Ultron, et Ultron tue Virgil puis lance l'essaim contre l'humanité. Vision répond comme Wanda l'avait fait : il enferme Ultron dans une sitcom et lui parle du deuil, jusqu'à ce qu'Ultron détruise lui-même l'essaim et s'en aille, vivant, libre et avec quelques nanorobots gardés de côté. L'effort épuise Vision. Billy arrive et, avec Tommy, le ramène, et père et fils partent rendre visite à Billy chez lui. Wanda n'apparaît jamais dans l'histoire proprement dite."
       ],
       "stinger": "Il y a deux scènes au milieu du générique. Dans la première, Ultron a conservé le disque qui contient Jocasta. Dans la seconde, au mont Wundagore, une silhouette encapuchonnée réveille Wanda, ensevelie là depuis qu'elle a fait s'effondrer la montagne sur elle-même, parce qu'elle veut son pouvoir. C'est le Docteur Fatalis, et c'est le passage de relais vers Avengers: Doomsday."
+    },
+    "avengers-doomsday": {
+      "paragraphs": [
+        "Reed Richards réunit les Avengers et les X-Men pour sauver les trois Terres à l’aide de canons à antimatière. Fatalis retourne les armes contre le monde des mutants. Scott Lang se miniaturise pour saboter un canon et appelle Cassie pour lui dire adieu. Il meurt en le détruisant, sans pouvoir sauver la Terre des X-Men.",
+        "Thor et Steve Rogers trouvent Loki mort. Fatalis a arraché le Cœur du Monde à l’arbre qui maintient la cohésion du multivers. Les héros se précipitent en Latvérie pour le récupérer avant la collision des deux dernières Terres. Thor arrache le masque de Fatalis et reconnaît le visage de Tony Stark. Son hésitation lui coûte la vie.",
+        "Fatalis attribue la mort de sa femme et de son fils au voyage de Steve et Peggy. Il sacrifie James, le fils du couple, pour achever son sortilège. Les deux Terres entrent en collision. Fatalis transforme les survivants qu’il a rassemblés en sujets de Battleworld. Une capsule s’y écrase avec à son bord un autre Tony Stark."
+      ],
+      "stinger": "Le générique rend hommage à Patrick Stewart. Les séances en Infinity Vision proposent une scène supplémentaire où des Hulks rouges chevauchent des dinosaures sur Battleworld."
     },
     "deadpool-and-wolverine": {
       "paragraphs": [

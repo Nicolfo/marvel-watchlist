@@ -1,6 +1,6 @@
 {
   "name": "marvel-watchlist",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "private": true,
   "description": "Explore every Marvel Studios film and series in a suggested order, driven by a story-dependency graph.",
   "scripts": {
@@ -28,10 +28,10 @@
     "seed": "tsx prisma/seed.ts"
   },
   "dependencies": {
-    "next": "^16.3.8",
+    "next": "16.5.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "zod": "^4.1.5"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.1.13",
@@ -41,7 +41,7 @@
     "tailwindcss": "^4.1.13",
     "tsx": "^4.20.0",
     "typescript": "^5.9.0",
-    "vitest": "^3.2.0"
+    "vitest": "^5.1.2"
   },
   "optionalDependencies": {
     "@prisma/client": "^6.16.0",
@@ -49,5 +49,11 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "overrides": {
+    "@prisma/config": {
+      "deepmerge-ts": "8.0.3",
+      "effect": "3.22.6"
+    }
   }
 }

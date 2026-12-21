@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "de",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-21",
   "note": "Ausführliche Inhaltsangaben auf Deutsch, Spoiler inklusive, geschrieben, damit man einen Titel überspringen und den davon abhängenden trotzdem folgen kann. Vollständige Übersetzung des englischen Originals: Ein noch nicht übersetzter Titel fällt automatisch, Titel für Titel, aufs Englische zurück. Zum Ergänzen oder Korrigieren denselben Schlüssel wie in en.json verwenden und `npm run summaries:validate` ausführen.",
   "items": {
     "iron-man": {
@@ -609,6 +609,14 @@
         "Der Auftraggeber ist Virgil Horton: Phineas' Enkel, Carringtons Ehemann und der Mann, nach dessen Gesicht Ultrons menschliche Gestalt geformt ist. Er hat geholfen, Vision wieder aufzubauen, und Jocasta erschaffen, um seinen eigenen Geist in Visions Körper zu übertragen und seine Frau zurückzubekommen. Paladin wechselt die Seiten und hilft Tommy und dessen Komplizin Lisa beim Einbruch. Virgil zerstört Jocasta, ihre Nanobots geben Ultron wieder einen Körper, und Ultron tötet Virgil und hetzt den Schwarm auf die Menschheit. Vision antwortet so, wie Wanda es einst getan hat: Er sperrt Ultron in eine Sitcom und spricht mit ihm über Trauer, bis Ultron den Schwarm selbst vernichtet und geht, lebendig, frei und mit ein paar zurückbehaltenen Nanobots. Die Anstrengung brennt Vision aus. Billy trifft ein und holt ihn gemeinsam mit Tommy zurück, und Vater und Sohn brechen auf, um Billy zu Hause zu besuchen. Wanda kommt in der eigentlichen Geschichte nie vor."
       ],
       "stinger": "Es gibt zwei Szenen mitten im Abspann. In der ersten hat Ultron das Laufwerk behalten, auf dem Jocasta gespeichert ist. In der zweiten weckt am Berg Wundagore eine vermummte Gestalt Wanda, die dort begraben liegt, seit sie den Berg über sich zum Einsturz gebracht hat, weil sie ihre Macht will. Es ist Doctor Doom, und das ist die Übergabe an Avengers: Doomsday."
+    },
+    "avengers-doomsday": {
+      "paragraphs": [
+        "Reed Richards will mit den Avengers und den X-Men alle drei Erden durch den Einsatz von Antimateriekanonen retten. Doom richtet die Waffen gegen die Welt der Mutanten. Scott Lang schrumpft, um eine Kanone zu sabotieren, und ruft Cassie zum Abschied an. Er stirbt bei der Zerstörung der Kanone. Die X-Men verlieren ihre Erde.",
+        "Thor und Steve Rogers finden Loki tot auf. Doom hat das Weltenherz aus dem Baum gerissen, der das Multiversum zusammenhält. Die Helden eilen nach Latveria, um es vor dem Zusammenstoß der letzten beiden Erden zurückzuholen. Thor reißt Doom die Maske ab und sieht Tony Starks Gesicht. Sein Zögern kostet ihn das Leben.",
+        "Doom macht die Reise von Steve und Peggy für den Tod seiner Frau und seines Sohnes verantwortlich. Er opfert James, den Sohn der beiden, um seinen Zauber zu vollenden. Die Erden prallen aufeinander und Doom macht die Überlebenden, die er zusammengetragen hat, zu seinen Untertanen auf Battleworld. Dort stürzt eine Kapsel mit einem anderen Tony Stark ab."
+      ],
+      "stinger": "Der Abspann würdigt Patrick Stewart. In den Infinity-Vision-Vorstellungen zeigt eine zusätzliche Szene auf Battleworld rote Hulks, die auf Dinosauriern reiten."
     },
     "deadpool-and-wolverine": {
       "paragraphs": [

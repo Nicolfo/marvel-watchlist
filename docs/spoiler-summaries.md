@@ -21,7 +21,7 @@ is what the rest of this document is about.
 | Where | The title page header | Its own panel, directly below |
 | Contains spoilers | No | Yes, deliberately, including the ending |
 | Shown by default | Always | Never, unless you opt in |
-| Source | TMDB, per language (`/api/artwork/[id]/meta?lang=`) | `data/summaries/<locale>.json`, per language |
+| Source | `data/synopses.json` when available, otherwise TMDB (`/api/artwork/[id]/meta?lang=`) | `data/summaries/<locale>.json`, per language |
 | Reaches the browser | With the page | Only when revealed (`/api/summary/[id]?lang=`) |
 
 Adding the second one did not change the first. The spoiler-free synopsis is

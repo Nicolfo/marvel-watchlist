@@ -18,6 +18,15 @@ import {
 } from "./engine";
 
 describe("dataset", () => {
+  it("only keeps the Doomsday link to Secret Wars provisional", () => {
+    const edges = graphData.edges.filter(
+      (edge) => edge.from === "avengers-doomsday" || edge.to === "avengers-doomsday",
+    );
+    expect(edges.filter((edge) => edge.provisional).map((edge) => edge.to)).toEqual([
+      "avengers-secret-wars",
+    ]);
+  });
+
   it("matches the schema", () => {
     const result = graphDataSchema.safeParse(raw);
     expect(result.error?.issues ?? []).toEqual([]);
@@ -231,8 +240,6 @@ describe("prerequisites", () => {
   it("stops walking past titles you have already watched", () => {
     // Endgame's only must-prerequisite is Infinity War, so ticking Infinity War
     // off must collapse the whole chain behind it rather than just one step.
-    // This used to run on Secret Wars and Doomsday, which stopped being a deep
-    // chain once Endgame -> Doomsday was corrected to "could".
     const cold = missingPrerequisites(graph, "avengers-endgame", new Set(), "must");
     expect(cold.length).toBeGreaterThan(3);
     expect(cold.map((s) => s.title.id)).toContain("captain-america-the-first-avenger");

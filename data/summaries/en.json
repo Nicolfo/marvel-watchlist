@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "en",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-21",
   "note": "Detailed plot summaries, spoilers and all, written so a reader can skip a title and still follow the ones that depend on it. Original prose written for this project, not copied from Wikipedia, a wiki or a press kit, so it ships under the repository's own licence. Only titles that have actually been released are summarised. This is the English base: every other locale falls back to it per title, so a translation may cover as few titles as its translator has reached. Corrections and additions are welcome: edit one file and open a PR.",
   "items": {
     "iron-man": {
@@ -609,6 +609,14 @@
         "The Client is Virgil Horton: Phineas's grandson, Carrington's husband and the man Ultron's human face was modelled on. He helped rebuild Vision and made Jocasta so that he could move his own mind into Vision's body and have his wife back. Paladin changes sides and helps Tommy and his partner Lisa break in. Virgil destroys Jocasta, her nanobots give Ultron a body again, and Ultron kills Virgil and turns the swarm on humanity. Vision answers the way Wanda once did: he shuts Ultron inside a sitcom and talks to him about grief, until Ultron destroys the swarm himself and leaves, alive, free and with a few nanobots kept back. The effort burns Vision out. Billy arrives and, together with Tommy, brings him back, and father and son set off to visit Billy at home. Wanda never appears in the story itself."
       ],
       "stinger": "There are two mid-credits scenes. In the first, Ultron has kept the drive that holds Jocasta. In the second, at Mount Wundagore, a hooded figure wakes Wanda, buried there since she brought the mountain down on herself, because he wants her power. He is Doctor Doom, and this is the hand-off to Avengers: Doomsday."
+    },
+    "avengers-doomsday": {
+      "paragraphs": [
+        "Reed Richards recruits the Avengers and the X-Men to save all three Earths with antimatter cannons. Victor von Doom turns the weapons against the mutants’ world. Scott Lang shrinks down to sabotage a cannon and calls Cassie to say goodbye. He dies destroying it, but the X-Men lose their Earth.",
+        "Thor and Steve Rogers find Loki dead. Doom has torn the World Heart from the tree that holds the multiverse together. The heroes race to Latveria to get it back before the last two Earths collide. Thor tears off Doom’s mask and sees Tony Stark’s face. His hesitation costs him his life.",
+        "Doom blames Steve’s journey with Peggy for the deaths of his wife and son. He sacrifices Steve and Peggy’s son James to complete a spell. The last Earths collide and Doom turns the survivors he has collected into subjects of Battleworld. A capsule crashes there with another Tony Stark inside."
+      ],
+      "stinger": "The credits pay tribute to Patrick Stewart. An extra scene in Infinity Vision screenings shows red Hulks riding dinosaurs on Battleworld."
     },
     "deadpool-and-wolverine": {
       "paragraphs": [

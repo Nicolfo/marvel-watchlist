@@ -36,7 +36,12 @@ describe("imdbUrl", () => {
 
   it("searches the right section for series vs films", () => {
     expect(imdbUrl(title("vision-quest"))).toContain("ttype=tv");
-    expect(imdbUrl(title("avengers-doomsday"))).toContain("ttype=ft");
+    expect(imdbUrl({ ...title("avengers-doomsday"), imdbId: undefined })).toContain("ttype=ft");
+  });
+
+  it("links Doomsday directly to IMDb without promising a Disney+ stream", () => {
+    expect(imdbUrl(title("avengers-doomsday"))).toBe("https://www.imdb.com/title/tt21357150/");
+    expect(providersFor(title("avengers-doomsday"))).toEqual([]);
   });
 
   it("only ever stores well-formed IMDb ids", () => {

@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
+import synopses from "@data/synopses.json";
 import { getGraph } from "../graph/catalog";
 import { isReleased } from "../graph/engine";
 import { DEFAULT_LOCALE, isLocale, LOCALE_CODES } from "@/i18n/config";
@@ -25,6 +26,16 @@ const files = readdirSync(DIR)
 const PENDING = ["spider-man-brand-new-day", "wonder-man", "punisher-special-presentation"];
 
 describe("summaries dataset", () => {
+  it.each(LOCALE_CODES)("has a separate Doomsday synopsis, plot and credits in %s", async (locale) => {
+    const descriptions: Record<string, string> = synopses["avengers-doomsday"];
+    const synopsis = descriptions[locale];
+    expect(synopsis?.trim()).toBeTruthy();
+    const summary = await resolveSummary("avengers-doomsday", locale);
+    expect(summary?.language).toBe(locale);
+    expect(summary?.entry.stinger).toBeTruthy();
+    expect(summary?.entry.paragraphs).not.toContain(synopsis);
+  });
+
   it("has a file for every registered language and vice versa", () => {
     expect(files.sort()).toEqual([...SUMMARY_LOCALES].sort());
   });

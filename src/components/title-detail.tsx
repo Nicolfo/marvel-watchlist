@@ -24,30 +24,27 @@ import { StrictnessPicker } from "./strictness-picker";
 import { Badge, EdgeBadge, ProgressBar, TitleMeta, kindKey, usePhaseLabel } from "./ui";
 
 /**
- * The synopsis is fetched from /api/artwork/[id]/meta rather than passed in
- * from the server. It comes from the same keyed TMDB lookup as the artwork, so
- * awaiting it during render would make this page dynamic; the key still stays
- * server-side behind that endpoint. It is supplementary text, so arriving a
- * beat after the rest of the page costs nothing.
+ * A local spoiler-free synopsis can be prerendered. For other titles we
+ * fetch the synopsis from /api/artwork/[id]/meta to keep the page static.
  *
  * The active locale goes with the request: TMDB is translated, so the short
  * synopsis is one of the few pieces of catalog text this app *can* show in the
  * reader's own language. It falls back to English where TMDB has no
  * translation, which is common for the one-shots and shorts.
  */
-export function TitleDetail({ id, summary }: { id: string; summary?: SummaryMeta }) {
+export function TitleDetail({ id, summary, synopsis }: { id: string; summary?: SummaryMeta; synopsis?: string }) {
   const graph = getGraph();
   const { ready, watched, strictness, toggle, catchUpTo, markUnwatched } = useWatchlist();
   const { t, n, locale } = useI18n();
   const path = useLocalePath();
   const phaseLabel = usePhaseLabel();
   const title = graph.byId.get(id);
-  const [overview, setOverview] = useState<{ text: string; language: string } | null>(null);
+  const [remoteOverview, setOverview] = useState<{ text: string; language: string } | null>(null);
+  const overview = synopsis ? { text: synopsis, language: locale } : remoteOverview;
   const enabled = useArtworkEnabled();
 
   useEffect(() => {
-    // Nothing to fetch when the server has no artwork source configured.
-    if (!enabled) return;
+    if (synopsis || !enabled) return;
     let cancelled = false;
     fetch(`/api/artwork/${encodeURIComponent(id)}/meta?lang=${encodeURIComponent(locale)}`)
       .then((response) => (response.ok ? response.json() : { overview: null }))
@@ -65,7 +62,7 @@ export function TitleDetail({ id, summary }: { id: string; summary?: SummaryMeta
     return () => {
       cancelled = true;
     };
-  }, [enabled, id, locale]);
+  }, [enabled, id, locale, synopsis]);
 
   const steps = useMemo(
     () => (title ? prerequisitesFor(graph, id, watched, strictness) : []),

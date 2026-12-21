@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.1.8 - 2026-12-21
+
+Marvel Watchlist v0.1.8 updates Avengers: Doomsday after its theatrical release and patches vulnerabilities in the app and its container.
+
+### Highlights
+
+- Read a spoiler-free synopsis in all fourteen languages, even without TMDB. Reveal the full plot, ending and credits separately. The recap draws on [TIME](https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/) and [GamesRadar+](https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-ending-explained/). Both links contain spoilers.
+- Update the watch order for Doomsday. Endgame is essential, Quantumania is optional, and Thor: Love and Thunder and VisionQuest join the list. Remove The Marvels and Deadpool & Wolverine as prerequisites. The link to Secret Wars remains a prediction.
+- Add the 150-minute runtime and direct IMDb link. Remove the Disney+ suggestion while the film is in theaters.
+- Upgrade Next.js to 16.5.3, refresh the Node and Alpine image, and update vulnerable validation, build and test dependencies.
+
+### Deployment
+
+The attached Helm chart defaults to `ghcr.io/nicolfo/marvel-watchlist:0.1.8`. Set `image.tag` to `0.1.8` if you override it.
+
+[Full changelog](https://github.com/Nicolfo/marvel-watchlist/compare/v0.1.7...v0.1.8)
+
 ## v0.1.7 - 2026-12-01
 
 Marvel Watchlist v0.1.7 adds VisionQuest as a released title, with its detailed summary in every language.

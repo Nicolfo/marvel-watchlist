@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "tr",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-21",
   "note": "Türkçe ayrıntılı özetler, sürprizler dahil; bir yapımı atlayan okurun ona bağlı olanları yine de takip edebilmesi için yazıldı. İngilizce aslın eksiksiz çevirisi: henüz çevrilmemiş bir başlık, tek tek, otomatik olarak İngilizceye döner. Bir kaydı eklemek ya da düzeltmek için en.json'daki anahtarın aynısını kullanın ve `npm run summaries:validate` komutunu çalıştırın.",
   "items": {
     "iron-man": {
@@ -609,6 +609,14 @@
         "Müşteri, Virgil Horton'dır: Phineas'ın torunu, Carrington'ın kocası ve Ultron'un insan yüzüne model olan adam. Vizyon'un yeniden inşasına yardım etmiş, Jocasta'yı da kendi zihnini Vizyon'un bedenine aktarıp karısına yeniden kavuşmak için yaratmıştır. Paladin taraf değiştirir ve Tommy ile ortağı Lisa'nın içeri girmesine yardım eder. Virgil Jocasta'yı yok eder, onun nanobotları Ultron'a yeniden bir beden verir, Ultron da Virgil'i öldürüp sürüyü insanlığın üzerine salar. Vizyon, bir zamanlar Wanda'nın yaptığı gibi karşılık verir: Ultron'u bir sitcom'un içine kapatır ve onunla yas hakkında konuşur; sonunda sürüyü Ultron kendisi yok eder ve gider, canlı, özgür ve birkaç nanobotu yanında alıkoymuş olarak. Bu çaba Vizyon'u tüketir. Billy gelir ve Tommy'yle birlikte onu geri getirir; baba oğul da Billy'yi evinde ziyaret etmek üzere yola çıkar. Wanda asıl hikâyede hiç görünmez."
       ],
       "stinger": "Jeneriğin ortasında iki sahne vardır. İlkinde Ultron, Jocasta'yı barındıran sürücüyü saklamıştır. İkincisinde, Wundagore Dağı'nda kukuletalı bir figür, dağı kendi üstüne yıktığından beri orada gömülü olan Wanda'yı uyandırır, çünkü onun gücünü istemektedir. Bu kişi Doktor Doom'dur ve sahne, Avengers: Doomsday'e uzanan bayrak teslimidir."
+    },
+    "avengers-doomsday": {
+      "paragraphs": [
+        "Reed Richards üç Dünya’yı da antimadde toplarıyla kurtarmak için Yenilmezler ile X-Men’i bir araya getirir. Doom silahları mutantların dünyasına çevirir. Scott Lang toplardan birini sabote etmek için küçülür ve vedalaşmak üzere Cassie’yi arar. Topu yok ederken hayatını kaybeder ama X-Men’in dünyası yine de yok olur.",
+        "Thor ve Steve Rogers, Loki’yi ölü bulur. Doom, çoklu evreni bir arada tutan ağaçtan Dünya’nın Kalbi’ni söküp almıştır. Kahramanlar son iki Dünya çarpışmadan önce onu geri almak için Latveria’ya koşar. Thor, Doom’un maskesini çıkarınca Tony Stark’ın yüzünü görür. Bir anlık tereddüdü hayatına mal olur.",
+        "Doom, karısıyla oğlunun ölümünden Steve ve Peggy’nin yolculuğunu sorumlu tutar. Büyüsünü tamamlamak için çiftin oğlu James’i kurban eder. Son iki Dünya çarpışır ve Doom hayatta kalanlar arasından topladığı kişileri Battleworld’de kendi tebaasına dönüştürür. İçinde başka bir Tony Stark’ın olduğu bir kapsül bu yeni dünyaya düşer."
+      ],
+      "stinger": "Jenerikte Patrick Stewart anılır. Infinity Vision gösterimlerine eklenen sahnede kırmızı Hulklar Battleworld’de dinozorların sırtında ilerler."
     },
     "deadpool-and-wolverine": {
       "paragraphs": [

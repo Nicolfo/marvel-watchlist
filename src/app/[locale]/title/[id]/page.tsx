@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import synopses from "@data/synopses.json";
 import { notFound } from "next/navigation";
 import { TitleDetail } from "@/components/title-detail";
 import { JsonLd } from "@/components/json-ld";
@@ -92,6 +93,8 @@ export default async function TitlePage({
   // be serialised into this page's flight payload and put the spoiler in the
   // page source. Falls back to English per title.
   const summary = await summaryMetaFor(id, locale);
+  const local: Record<string, Record<string, string>> = synopses;
+  const synopsis = local[id]?.[locale];
 
   const isSeries = title.kind === "series" || title.kind === "animation";
   // Links the entry to its IMDb record, which is how a search engine
@@ -103,6 +106,7 @@ export default async function TitlePage({
     name: title.title,
     url: absoluteUrl(localeUrl(`/title/${title.id}`, locale)),
     datePublished: title.releaseDate ?? undefined,
+    description: synopsis,
     inLanguage: locale,
   };
 
@@ -125,10 +129,7 @@ export default async function TitlePage({
               }
         }
       />
-      {/* The synopsis is fetched by the client from /api/artwork/[id]/meta
-          rather than awaited here: resolving it on the server would need a TMDB
-          key at request time, which would make all of these dynamic. */}
-      <TitleDetail id={id} summary={summary} />
+      <TitleDetail id={id} summary={summary} synopsis={synopsis} />
     </>
   );
 }

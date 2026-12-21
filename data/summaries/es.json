@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "locale": "es",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-21",
   "note": "Resúmenes detallados en español, con spoilers incluidos, escritos para que quien se salte un título pueda seguir igualmente los que dependen de él. Traducción completa del original inglés: cualquier título que no esté traducido recurre automáticamente al inglés, uno a uno. Para añadir o corregir una entrada, usa la misma clave que en en.json y ejecuta `npm run summaries:validate`.",
   "items": {
     "iron-man": {
@@ -609,6 +609,14 @@
         "El Cliente es Virgil Horton: nieto de Phineas, marido de Carrington y el hombre que sirvió de modelo para el rostro humano de Ultron. Ayudó a reconstruir a Visión y creó a Jocasta para trasladar su propia mente al cuerpo de Visión y recuperar a su esposa. Paladín cambia de bando y ayuda a Tommy y a su compañera Lisa a entrar. Virgil destruye a Jocasta, los nanobots de ella vuelven a darle un cuerpo a Ultron, y Ultron mata a Virgil y lanza el enjambre contra la humanidad. Visión responde como lo hizo Wanda: encierra a Ultron en una sitcom y le habla del duelo, hasta que es el propio Ultron quien destruye el enjambre y se marcha, vivo, libre y con unos cuantos nanobots guardados. El esfuerzo deja a Visión agotado. Llega Billy y, junto con Tommy, lo trae de vuelta, y padre e hijo parten a visitar a Billy en su casa. Wanda no aparece en ningún momento de la historia en sí."
       ],
       "stinger": "Hay dos escenas a mitad de los créditos. En la primera, Ultron ha conservado la unidad que contiene a Jocasta. En la segunda, en el monte Wundagore, una figura encapuchada despierta a Wanda, enterrada allí desde que se derrumbó la montaña encima, porque quiere su poder. Es el Doctor Doom, y es el relevo hacia Avengers: Doomsday."
+    },
+    "avengers-doomsday": {
+      "paragraphs": [
+        "Reed Richards reúne a los Vengadores y a los X-Men para salvar las tres Tierras con cañones de antimateria. Doom dirige las armas contra el mundo de los mutantes. Scott Lang se encoge para sabotear un cañón y llama a Cassie para despedirse. Muere al destruirlo, pero los X-Men pierden su Tierra.",
+        "Thor y Steve Rogers encuentran a Loki muerto. Doom ha arrancado el Corazón del Mundo del árbol que mantiene unido el multiverso. Los héroes se apresuran a llegar a Latveria para recuperarlo antes de que choquen las dos últimas Tierras. Thor le arranca la máscara a Doom y reconoce el rostro de Tony Stark. Ese instante de duda le cuesta la vida.",
+        "Doom culpa al viaje de Steve y Peggy de la muerte de su esposa y su hijo. Para completar el hechizo sacrifica a James, el hijo de la pareja. Las últimas Tierras chocan y Doom transforma a los supervivientes que ha reunido en súbditos de Battleworld. Allí se estrella una cápsula con otro Tony Stark a bordo."
+      ],
+      "stinger": "Los créditos rinden homenaje a Patrick Stewart. En las proyecciones en Infinity Vision, una escena extra muestra a varios Hulks rojos montados en dinosaurios en Battleworld."
     },
     "deadpool-and-wolverine": {
       "paragraphs": [
