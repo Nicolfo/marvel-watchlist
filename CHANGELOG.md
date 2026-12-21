@@ -1,5 +1,22 @@
 # Changelog
 
+## v0.1.9 - 2026-12-21
+
+Marvel Watchlist v0.1.9 expands the detailed summary of Avengers: Doomsday.
+
+### Highlights
+
+- The spoiler summary now covers the whole plot in all fourteen languages: the opening war between Earths, Doom's motive, both final battles and where everyone ends up on Battleworld. It is written from published recaps ([Wikipedia](https://en.wikipedia.org/wiki/Avengers:_Doomsday) and [TIME](https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/), both with spoilers) and has not yet been checked against a viewing.
+- The Chinese summary uses the same names for Thor and Peggy as the rest of the catalog.
+
+### Deployment
+
+Container image: `ghcr.io/nicolfo/marvel-watchlist:0.1.9`.
+
+The attached Helm chart is version `0.1.9` and defaults to the matching image tag. No values changes are needed.
+
+[Full changelog](https://github.com/Nicolfo/marvel-watchlist/compare/v0.1.8...v0.1.9)
+
 ## v0.1.8 - 2026-12-21
 
 Marvel Watchlist v0.1.8 updates Avengers: Doomsday after its theatrical release and patches vulnerabilities in the app and its container.
